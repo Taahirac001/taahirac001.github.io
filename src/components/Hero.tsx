@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { Mail, FileText, ArrowDown } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./icons";
 import Link from "next/link";
@@ -28,43 +27,30 @@ export function Hero() {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-emerald-500/5 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="max-w-4xl mx-auto text-center relative z-10">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-        >
+        <div className="animate-fade-in">
           <p className="text-emerald-400 font-mono text-sm mb-4 tracking-wider">
             APPLIED AI · PRODUCTION SUPPORT · WORKFLOW ORCHESTRATION
           </p>
-        </motion.div>
+        </div>
 
-        <motion.h1
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.1 }}
-          className="text-5xl md:text-7xl font-bold mb-6 leading-tight"
+        <h1
+          className="animate-fade-in text-5xl md:text-7xl font-bold mb-6 leading-tight"
         >
           Hello! I&apos;m{" "}
           <span className="gradient-text">Taahira</span>
-        </motion.h1>
+        </h1>
 
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-          className="text-lg md:text-xl text-zinc-400 max-w-2xl mx-auto mb-8 leading-relaxed"
+        <p
+          className="animate-fade-in text-lg md:text-xl text-zinc-400 max-w-2xl mx-auto mb-8 leading-relaxed"
         >
           Applied AI systems builder at ConnectiveRx. Production Support
           Engineer since 2019, promoted to Senior Production Support Engineer
           in July 2026. I build AI-assisted internal tools and train teams on
           investigation workflows across the incident lifecycle.
-        </motion.p>
+        </p>
 
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.3 }}
-          className="flex items-center justify-center gap-4 mb-12"
+        <div
+          className="animate-fade-in flex items-center justify-center gap-4 mb-12"
         >
           {socials.map(({ href, icon: Icon, label }) => (
             <Link
@@ -86,19 +72,16 @@ export function Hero() {
             <FileText size={16} />
             <span>Resume</span>
           </Link>
-        </motion.div>
+        </div>
 
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 1, delay: 0.8 }}
-          className="flex justify-center"
+        <div
+          className="animate-fade-in flex justify-center"
         >
           <ArrowDown
             size={20}
             className="text-zinc-600 animate-bounce"
           />
-        </motion.div>
+        </div>
       </div>
     </section>
   );
