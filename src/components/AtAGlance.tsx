@@ -4,7 +4,7 @@ import { AnimatedSection } from "./AnimatedSection";
 import { motion } from "framer-motion";
 
 const stats = [
-  { value: "6+", label: "Years in Production Support" },
+  { value: "7+", label: "Years in Production Support" },
   { value: "35+", label: "Executives Presented To" },
   { value: "2", label: "AI Platforms Built & Deployed" },
   { value: "∞", label: "Incidents Investigated" },
