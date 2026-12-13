@@ -40,7 +40,7 @@ export default function AboutPage() {
           <AnimatedSection delay={0.1} className="md:pt-[72px]">
             <figure className="mx-auto w-full max-w-[360px] overflow-hidden rounded-xl border border-emerald-500/20 bg-zinc-900 md:mx-0 md:max-w-[390px]">
               <Image
-                src="/taahira-carter-portrait-bw.jpg?v=6cd3a9b9"
+                src="/taahira-carter-portrait-bw.jpg?v=9fa9d407"
                 alt="Taahira Carter smiling"
                 width={960}
                 height={1200}
