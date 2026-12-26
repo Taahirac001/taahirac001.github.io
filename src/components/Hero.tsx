@@ -1,6 +1,6 @@
 "use client";
 
-import { Mail, FileText, ArrowDown } from "lucide-react";
+import { Mail, ArrowDown } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./icons";
 import Link from "next/link";
 
@@ -65,13 +65,6 @@ export function Hero() {
               <span className="hidden sm:inline">{label}</span>
             </Link>
           ))}
-          <Link
-            href="/Taahira_Carter_Resume.pdf?v=20261022"
-            className="flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white transition-colors duration-200 text-sm font-medium"
-          >
-            <FileText size={16} />
-            <span>Resume</span>
-          </Link>
         </div>
 
         <div
